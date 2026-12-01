@@ -1,0 +1,7 @@
+# macOS / 外接硬盘自动生成的元数据文件
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Thumbs.db
