@@ -20,5 +20,5 @@ j-ai-assets/
 
 | 角色 / 风格目录 | 核心定稿资产 | 提示词说明 |
 |---|---|---|
-| `角色/grok/日韩半写实_唯美半写实/` | `01-人物半身像-v1.png` / `-4k.png`、`02-全身三视图-v1.png` / `-4k.png` | [prompts/README.md](角色/grok/日韩半写实_唯美半写实/prompts/README.md) |
+| `角色/grok/日韩半写实_唯美半写实/` | `01-人物半身像-v1.png` / `-4k.png`、`02-全身三视图-v1.png` / `-4k.png`、`03-服装细节-v1.png` / `-4k.png`、`04-道具细节-v1.png` / `-4k.png` | [prompts/README.md](角色/grok/日韩半写实_唯美半写实/prompts/README.md) |
 | `角色/muse/` | `muse.png` / `muse-4k.png`、`01-人物半身像-v1.png` / `-4k.png`、`muse跳舞.mp4` | [prompts/README.md](角色/muse/prompts/README.md) |
