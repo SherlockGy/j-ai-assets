@@ -1,7 +1,0 @@
-Image 1 = 角色/muse/01-人物半身像-v1.png
-Image 2 = 角色/muse/muse.png
-
-Use case: precise-object-edit
-Input images: Image 1 is the edit target. Image 2 shows the character's more compact, delicate top ahoge proportion.
-Edit: change ONLY the single curved silver-white ahoge strand rising from the top crown of her head. It currently arcs too tall and too wide, reaching too close to the top edge of the image. Make this single curved silver-white ahoge noticeably smaller, shorter, and more delicate — about 60% of its current height and arc span (roughly the compact proportion in Image 2, rising modestly above the crown and curving gently to the viewer's left). Fill the newly exposed space above the smaller ahoge seamlessly with the exact same uniform neutral medium-dark studio grey backdrop.
-Keep everything else exactly unchanged: same face identity, lavender-violet eyes, gentle closed-lip slight smile, bangs, cobalt-blue infinity-loop (∞) hairpin on the viewer's right, silver-white to lavender-purple long wavy hair below the crown, dry-velvet porcelain skin, white fine-ribbed cropped athletic tank top with cobalt-blue trim and left-chest ∞ logo, bare midriff, right-wrist white wristband with ∞ logo, white pleated tennis skirt, pose, lighting, grey studio backdrop, framing, and 3:4 aspect ratio. Do not redraw, brighten, or restyle anything else. No text, no watermark.
